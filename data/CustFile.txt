@@ -1,0 +1,11 @@
+4571-2546-13459,Majors,Lilly,1313 Munchousen, ,Seatle,WA,89213-0000,9225.99
+4571-2546-13671,Munster,Herman,1313 Mockingbird Lane, ,Los Angeles,CA,95621-6089,11749.64
+4571-2546-13672,Munster,Lilly,1313 Mockingbird Lane, ,Los Angeles,CA,95621-6089,-3944.85
+4571-2546-13684,Munson,Hellen,4568 Mockingbird Lane,Apt. 99,Los Angeles,CA,96218-7032,65.2
+4576-2546-46798,Tang,Pu Din,45 Lovers Ln., ,Grand Prarie,TX,75148-1533,70.33
+4598-2546-86971,Lipps,Bugger,24 Hunterwasser, ,EllensBurg,VA,05621-0123,2693.76
+4598-2546-86972,Hummer,Cindy,48 Hunterwasser, ,Big Bug,VA,06022-9033,507.69
+4599-2546-97451,Chong,Yon,325 Faircrest Dr.,Apt D,Arlington,TX,76018-6033,2656.26
+4599-2546-97452,Chul,Pun C.,985 Faircrest Dr.,Apt D,Arlington,TX,76018-6033,-200.46
+4599-2546-98456,Husein,Ahmed,2424 Second St.,Apt 123,Ft. Worth,TX,76180-4040,5555.06
+4999-2546-98413,Huttin,Anne,45 Second St.,Apt 198,Stevenville,TX,73210-1283,4612.76

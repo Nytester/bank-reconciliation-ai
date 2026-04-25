@@ -1,0 +1,8 @@
+Bank Reconciliation Error Report
+============================================================
+Acct: 4571-2546-13684 Date: 10/03/2021 Amount: 4500.0     Ref: 1117       Reason: Duplicate check number 1117 for account 4571-2546-13684
+Acct: 4576-2546-46719 Date: 10/11/2021 Amount: 45.0       Ref: 601        Reason: Bogus account number 4576-2546-46719 (no matching customer)
+Acct: 4576-2546-46719 Date: 10/21/2021 Amount: 10.0       Ref: 602        Reason: Bogus account number 4576-2546-46719 (no matching customer)
+Acct: 4590-2546-13135 Date: 10/22/2021 Amount: 450.0      Ref: 606        Reason: Bogus account number 4590-2546-13135 (no matching customer)
+Acct: 4598-2546-86971 Date: 10/03/2021 Amount: 20.0       Ref: 1359       Reason: Duplicate check number 1359 for account 4598-2546-86971
+Acct: 4599-2348-98456 Date: 10/21/2021 Amount: 130.6      Ref: 1583       Reason: Bogus account number 4599-2348-98456 (no matching customer)
